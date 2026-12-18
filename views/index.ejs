@@ -78,7 +78,7 @@
                     <th>FECHANAC</th>
                     <th>SALARIO</th>
                     <th>PROFESIÓN</th>
-                    <th>ACCIÓN</th>
+                    
                 </tr>
             </thead>
             <tbody>
@@ -95,9 +95,7 @@
                     <td><%= new Date(p.fechanac).toISOString().split('T')[0] %></td>
                     <td>$<%= p.salario %></td>
                     <td><%= p.profesion %></td>
-                    <td>
-                        <a href="/eliminar/<%= p.id %>" class="btn btn-danger btn-sm">Eliminar</a>
-                    </td>
+                    
                 </tr>
                 <% }) %>
             </tbody>
